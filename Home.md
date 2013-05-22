@@ -3,4 +3,4 @@ _The Events Calendar Category Colors_ is a plugin that functions as an add-on to
 * [[Getting-Started]]
 * [[Changing-the-Legend-Position]]
 * [[How-Legend-Superpowers-Work]]
-* [[Which-Version-Should-I-Use]]
+* [[Which-Version-Should-I-Use?]]
