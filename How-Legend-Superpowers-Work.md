@@ -2,4 +2,4 @@ If you have enabled a category legend then you can optionally enable _legend sup
 
 The effect can be reversed by clicking on the same category label a second time, or by clicking on a different category - in which case it will become the focus. Here is a screenshot showing the focus effect (with events belonging to the _Kid's Stuff_ category remaining bright and other events dimmed by comparison):
 
-[http://files.codingkills.me/teccc/superpowers-focus.png](Focused on one category using legend superpowers)
+![Focused on one category using legend superpowers](http://files.codingkills.me/teccc/superpowers-focus.png)
