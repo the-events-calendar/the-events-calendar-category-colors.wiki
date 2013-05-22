@@ -1,6 +1,15 @@
 _The Events Calendar Category Colors_ is a plugin that functions as an add-on to Modern Tribe's own (and excellent) plugin, _The Events Calendar._ It adds some visual eye candy by letting you choose background, border and text colors to help visitors differentiate between different event categories and letting certain events stand out from the crowd.
 
+Some quick links to help you:
+
 * [[Getting-Started]]
 * [[Changing-the-Legend-Position]]
 * [[How-Legend-Superpowers-Work]]
 * [[Which-Version-Should-I-Use?]]
+
+If you need help or spot a problem you can:
+
+* [Report an issue right here on GitHub](https://github.com/afragen/events-calendar-category-colors/issues)
+* [Seek help over on our wordpress.org support page](http://wordpress.org/support/plugin/the-events-calendar-category-colors)
+
+Thanks!
