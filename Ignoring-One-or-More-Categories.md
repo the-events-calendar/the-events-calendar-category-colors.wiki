@@ -4,7 +4,7 @@ First of all you need to obtain the _slugs_ for each category that you wish to i
 
 There are a few different ways that you might obtain the slug, but one of the easiest is to visit the Category Colors settings tab - the slugs for each category are listed in the lefthand-most column of the settings table:
 
-![The slugs are listed within the Category Colors settings tab](http://files.codingkills.me//teccc/slugs-list-settings-tab.png)
+![The slugs are listed within the Category Colors settings tab](http://files.codingkills.me/teccc/slugs-list-settings-tab.png)
 
 Once you have decided which categories you wish _The Events Calendar Category Colors_ to ignore (and have collated the slugs) you can add a snippet like this to _functions.php:_
 
