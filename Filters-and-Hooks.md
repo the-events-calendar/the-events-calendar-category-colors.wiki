@@ -2,7 +2,23 @@
 
 ### teccc_legend_html
 
-Not quite sure how to explain this one ;-)
+This filter can be used to add content before or after the legend - advanced users could even use it to modify the legend itself (but be aware of the potential to break other features if you do so!).
+
+A straightforward example would be adding a note of explanation as to what happens if you click on a category within the legend. Try adding the following snippet to your theme's _functions.php_ file, or some other suitable place:
+
+``` php
+add_filter('teccc_legend_html', 'add_legend_explanation');
+
+function add_legend_explanation($html) {
+	return '<div class="legend-explanation"> To focus on events from only one of these categories, '
+		.'just click on the relevant label. </div>'
+		.$html;
+}
+```
+
+You should then see a line of text above the legend, something like this:
+
+![An example of a label added before the legend](http://files.codingkills.me/teccc/label-before-legend.png)
 
 ## Hooks
 
