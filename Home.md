@@ -7,6 +7,7 @@ Some quick links to help you:
 * [[How-Legend-Superpowers-Work]]
 * [[Which-Version-Should-I-Use?]]
 * [[Ignoring-One-or-More-Categories]]
+* [[Adding-Additional-Text-Colors]]
 
 If you need help or spot a problem you can:
 
