@@ -8,6 +8,7 @@ Some quick links to help you:
 * [[Which-Version-Should-I-Use?]]
 * [[Ignoring-One-or-More-Categories]]
 * [[Adding-Additional-Text-Colors]]
+* [[Filters-and-Hooks]]
 
 If you need help or spot a problem you can:
 
