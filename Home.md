@@ -6,6 +6,7 @@ Some quick links to help you:
 * [[Changing-the-Legend-Position]]
 * [[How-Legend-Superpowers-Work]]
 * [[Which-Version-Should-I-Use?]]
+* [[Ignoring-One-or-More-Categories]]
 
 If you need help or spot a problem you can:
 
