@@ -7,9 +7,10 @@ Some quick links to help you:
 * [[Which-Version-Should-I-Use?]]
 * [[Customizing-Category-Colors-Plugin]]
   * [[Filters-and-Hooks]]
-  * [[Changing-the-Legend-Position]]
-  * [[Ignoring-One-or-More-Categories]]
-  * [[Adding-Additional-Text-Colors]]
+  * Settings Functions
+      * [[Changing-the-Legend-Position]]
+      * [[Ignoring-One-or-More-Categories]]
+      * [[Adding-Additional-Text-Colors]]
 
 If you need help or spot a problem you can:
 
