@@ -1,0 +1,20 @@
+We have created several _filters_, _hooks_, and _settings functions_ to assist in customizing The Events Calendar Category Colors plugin. These customizations will need to be placed in your _functions.php_ file.
+
+You should enclose all settings in the following code block to prevent any errors.
+
+    if( class_exists( 'TribeEventsCategoryColors' )) {
+
+	    ...
+
+    }
+
+As an example,
+
+    if( class_exists( 'TribeEventsCategoryColors' )) {
+
+	    teccc_reposition_legend('tribe_events_month_after_the_grid');
+	    teccc_add_text_color( 'Red', '#f00' );
+
+    }
+
+This will prevent any unnecessary errors if the plugin is ever deactivated.
