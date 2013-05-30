@@ -24,7 +24,7 @@ You should then see a line of text above the legend, something like this:
 
 ### teccc_add_legend_css
 
-If you want to make additions to the default legend CSS you can use the action hook _'teccc_add_legend_css'_. Call it from your theme's functions.php in the following syntax.
+If you want to make additions to the default legend CSS you can use the action hook _'teccc_add_legend_css'_. Call it from your theme's _functions.php_ in the following syntax.
 
     add_action( 'teccc_add_legend_css', 'my_extra_legend_css' );
     function my_extra_legend_css () {
