@@ -12,7 +12,7 @@ As an example,
 
     if( class_exists( 'Tribe_Events_Category_Colors' )) {
 
-	    teccc_reposition_legend('tribe_events_month_after_the_grid');
+	    teccc_reposition_legend('tribe_events_before_footer');
 	    teccc_add_text_color( 'Red', '#f00' );
 
     }
