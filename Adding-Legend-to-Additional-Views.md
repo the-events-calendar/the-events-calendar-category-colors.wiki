@@ -14,4 +14,6 @@ teccc_add_legend_view( 'upcoming' );
 teccc_add_legend_view( 'photo' );
 ```
 
-The additional views available are `upcoming, day, photo, week`. Please note, some of these views are only available with _The Events Calendar PRO_.
+The additional views available are `upcoming, day, photo, week`.
+
+Please note, some of these views are only available with _The Events Calendar PRO_.
