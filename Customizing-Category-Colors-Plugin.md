@@ -12,8 +12,9 @@ As an example,
 
     if( class_exists( 'Tribe_Events_Category_Colors' )) {
 
-	    teccc_reposition_legend('tribe_events_before_footer');
+	    teccc_reposition_legend( 'tribe_events_before_footer' );
 	    teccc_add_text_color( 'Red', '#f00' );
+            teccc_add_legend_view( 'upcoming' );
 
     }
 
