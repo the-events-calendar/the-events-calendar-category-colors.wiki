@@ -14,7 +14,7 @@ As an example,
 
 	    teccc_reposition_legend( 'tribe_events_before_footer' );
 	    teccc_add_text_color( 'Red', '#f00' );
-            teccc_add_legend_view( 'upcoming' );
+	    teccc_add_legend_view( 'upcoming' );
 
     }
 
