@@ -2,16 +2,16 @@ _The Events Calendar Category Colors_ is a plugin that functions as an add-on to
 
 Some quick links to help you:
 
-* [[Getting-Started]]
-* [[How-Legend-Superpowers-Work]]
-* [[Which-Version-Should-I-Use?]]
-* [[Customizing-Category-Colors-Plugin]]
-  * [[Filters-and-Hooks]]
+* [[Getting Started]]
+* [[How Legend Superpowers Work]]
+* [[Which Version Should I Use?]]
+* [[Customizing Category Colors Plugin]]
+  * [[Filters and Hooks]]
   * Settings Functions
-      * [[Changing-the-Legend-Position]]
-      * [[Adding-Legend-to-Additional-Views]]
-      * [[Ignoring-One-or-More-Categories]]
-      * [[Adding-Additional-Text-Colors]]
+      * [[Changing the Legend Position]]
+      * [[Adding Legend to Additional Views]]
+      * [[Ignoring One or More Categories]]
+      * [[Adding Additional Text Colors]]
 
 If you need help or spot a problem you can:
 
