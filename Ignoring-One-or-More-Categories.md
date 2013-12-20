@@ -25,3 +25,4 @@ Or, more simply, this:
 teccc_ignore_slug('barn-dances', 'embassy-soirees');
 ```
 
+Be sure to refer to [[Customizing Category Colors Plugin]] for the proper implementation of settings.
