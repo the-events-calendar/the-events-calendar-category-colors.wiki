@@ -13,3 +13,5 @@ The idea is simple - we're specifying the action on which we want the legend to 
 ![The legend repositioned below the month grid](http://files.codingkills.me/teccc/legend-at-bottom.png)
 
 Within reason you can apply the same method to relocate the legend anywhere that a suitable action happens to fire.
+
+Be sure to refer to [[Customizing Category Colors Plugin]] for the proper implementation of settings.
