@@ -13,3 +13,5 @@ You can add as many additional colors as you like. They should then be available
 ![Extended dropdown (black, white, grey, imperial crimson)](http://files.codingkills.me/teccc/text-color-dropdown-extra.png)
 
 Please note that you must pass a valid color value that will be understood in the context of a cascading stylesheet. For example, _#fa0_ (hash symbol and three digits) or _#5690bb_ (hash symbol and six digits) - invalid color values are unlikely to achieve the results you are looking for!
+
+Be sure to refer to [[Customizing Category Colors Plugin]] for the proper implementation of settings.
