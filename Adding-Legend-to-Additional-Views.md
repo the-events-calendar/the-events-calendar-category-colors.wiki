@@ -17,3 +17,5 @@ teccc_add_legend_view( 'photo' );
 The additional views available are `upcoming, day, photo, week`.
 
 Please note, some of these views are only available with _The Events Calendar PRO_.
+
+Be sure to refer to [[Customizing Category Colors Plugin]] for the proper implementation of settings.
