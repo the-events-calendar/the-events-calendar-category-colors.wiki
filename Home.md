@@ -12,6 +12,7 @@ Some quick links to help you:
       * [[Adding Legend to Additional Views]]
       * [[Ignoring One or More Categories]]
       * [[Adding Additional Text Colors]]
+  * [[Setting up template overrides]]
 
 If you need help or spot a problem you can:
 
