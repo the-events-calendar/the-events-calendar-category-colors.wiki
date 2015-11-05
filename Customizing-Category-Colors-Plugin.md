@@ -2,7 +2,7 @@ We have created several _filters_, _hooks_, and _settings functions_ to assist i
 
 You should enclose all _settings functions_ in the following code block to prevent any errors.
 
-    if( class_exists( 'Tribe_Events_Category_Colors' )) {
+	if ( class_exists( '\\Fragen\\Category_Colors\\Main' ) ) {
 
 	    ...
 
@@ -10,7 +10,7 @@ You should enclose all _settings functions_ in the following code block to preve
 
 As an example,
 
-    if( class_exists( 'Tribe_Events_Category_Colors' )) {
+    if( class_exists( '\\Fragen\\Category_Colors\\Main' ) ) {
 
 	    teccc_reposition_legend( 'tribe_events_before_footer' );
 	    teccc_add_text_color( 'Red', '#f00' );
