@@ -20,6 +20,14 @@ You should then see a line of text above the legend, something like this:
 
 ![An example of a label added before the legend](http://files.codingkills.me/teccc/label-before-legend.png)
 
+### teccc_mobile_css
+
+This filter will modify or remove the default mobile CSS. If you like the mobile calendar to display the dots then use this.
+
+```php
+add_filter( 'teccc_mobile_css', __return_empty_string() );
+```
+
 ## Hooks
 
 ### teccc_add_legend_css
