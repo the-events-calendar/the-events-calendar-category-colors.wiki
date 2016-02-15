@@ -28,13 +28,27 @@ This filter will modify or remove the default mobile CSS. If you like the mobile
 add_filter( 'teccc_mobile_css', __return_empty_string() );
 ```
 
+### teccc_fix_category_link_color
+
+Use this filter is your theme seems to be overriding your link color. You will have to do some investigating on your own to find the CSS selector that is causing the override. Once you have that you can use this filter and version 4.5.0 of the plugin to fix it.
+
+As an example, your theme inserts a `<div id="homeContent">` just after the body tag. Your theme's CSS has the following `#homeContent a { color: #f00; }` that makes all the links red. Adding the following will make the calendar links style according to the plugin.
+
+```php
+add_filter( 'teccc_fix_category_link_color', function() { 
+    return '#homeContent'; 
+}); 
+```
+
 ## Hooks
 
 ### teccc_add_legend_css
 
 If you want to make additions to the default legend CSS you can use the action hook _'teccc_add_legend_css'_. Call it from your theme's _functions.php_ in the following syntax.
 
-    add_action( 'teccc_add_legend_css', 'my_extra_legend_css' );
-    function my_extra_legend_css () {
-        echo '#tribe-events #legend li { display: block; margin: 5px 40em; padding: 0; }';
-    }
+```php
+add_action( 'teccc_add_legend_css', 'my_extra_legend_css' );
+function my_extra_legend_css () {
+    echo '#tribe-events #legend li { display: block; margin: 5px 40em; padding: 0; }';
+}
+```
