@@ -7,13 +7,9 @@ This filter can be used to add content before or after the legend - advanced use
 A straightforward example would be adding a note of explanation as to what happens if you click on a category within the legend. Try adding the following snippet to your theme's _functions.php_ file, or some other suitable place:
 
 ``` php
-add_filter('teccc_legend_html', 'add_legend_explanation');
-
-function add_legend_explanation($html) {
-	return '<div class="legend-explanation"> To focus on events from only one of these categories, '
-		.'just click on the relevant label. </div>'
-		.$html;
-}
+add_filter( 'teccc_legend_html', function( $html ) {
+	echo '<div class="legend-explanation"> To focus on events from only one of these categories, just click on the relevant label. </div>' . $html;
+} );
 ```
 
 You should then see a line of text above the legend, something like this:
@@ -28,11 +24,23 @@ This filter will modify or remove the default mobile CSS. If you like the mobile
 add_filter( 'teccc_mobile_css', __return_empty_string() );
 ```
 
+To add additional CSS to the `mobile.css.php` page use the code example below, where `$additional_css` is the whatever additional CSS you wish to add.
+
+```
+add_filter( 'teccc_mobile_css', function( $css ) {
+	$additonal_css = '#tribe-events-footer:after, #tribe-events-footer:before, #tribe-events-header:after, #tribe-events-header:before { height: 50px; }' . "\n";
+
+	return substr_replace( $css, $additonal_css, - 2, 0 );
+} );
+```
+
 ### teccc_fix_category_link_color
 
 Use this filter is your theme seems to be overriding your link color. You will have to do some investigating on your own to find the CSS selector that is causing the override. Once you have that you can use this filter and version 4.5.0 of the plugin to fix it.
 
 As an example, your theme inserts a `<div id="homeContent">` just after the body tag. Your theme's CSS has the following `#homeContent a { color: #f00; }` that makes all the links red. Adding the following will make the calendar links style according to the plugin.
+
+`$empty` is what the filter returns. The default value is `null`. `$cat_selector` is the `.tribe-events-category-{$slug}` value for use in your return value.
 
 ```php
 add_filter( 'teccc_fix_category_link_color', function( $empty, $cat_selector ) {
@@ -47,8 +55,7 @@ add_filter( 'teccc_fix_category_link_color', function( $empty, $cat_selector ) {
 If you want to make additions to the default legend CSS you can use the action hook _'teccc_add_legend_css'_. Call it from your theme's _functions.php_ in the following syntax.
 
 ```php
-add_action( 'teccc_add_legend_css', 'my_extra_legend_css' );
-function my_extra_legend_css () {
-    echo '#tribe-events #legend li { display: block; margin: 5px 40em; padding: 0; }';
-}
+add_action( 'teccc_add_legend_css', function() {
+	echo '#tribe-events #legend li { display: block; margin: 5px 40em; padding: 0; }';
+} );
 ```
