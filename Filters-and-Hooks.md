@@ -35,9 +35,9 @@ Use this filter is your theme seems to be overriding your link color. You will h
 As an example, your theme inserts a `<div id="homeContent">` just after the body tag. Your theme's CSS has the following `#homeContent a { color: #f00; }` that makes all the links red. Adding the following will make the calendar links style according to the plugin.
 
 ```php
-add_filter( 'teccc_fix_category_link_color', function() { 
-    return '#homeContent'; 
-}); 
+add_filter( 'teccc_fix_category_link_color', function( $empty, $cat_selector ) {
+	return '#homeContent ' . $cat_selector . ' a, ';
+}, 10, 2 );
 ```
 
 ## Hooks
