@@ -6,7 +6,7 @@ This filter can be used to add content before or after the legend - advanced use
 
 A straightforward example would be adding a note of explanation as to what happens if you click on a category within the legend. Try adding the following snippet to your theme's _functions.php_ file, or some other suitable place:
 
-``` php
+```php
 add_filter( 'teccc_legend_html', function( $html ) {
 	echo '<div class="legend-explanation"> To focus on events from only one of these categories, just click on the relevant label. </div>' . $html;
 } );
@@ -26,7 +26,7 @@ add_filter( 'teccc_mobile_css', __return_empty_string() );
 
 To add additional CSS to the `mobile.css.php` page use the code example below, where `$additional_css` is the whatever additional CSS you wish to add.
 
-```
+```php
 add_filter( 'teccc_mobile_css', function( $css ) {
 	$additonal_css = '#tribe-events-footer:after, #tribe-events-footer:before, #tribe-events-header:after, #tribe-events-header:before { height: 50px; }' . "\n";
 
@@ -45,6 +45,20 @@ As an example, your theme inserts a `<div id="homeContent">` just after the body
 ```php
 add_filter( 'teccc_fix_category_link_color', function( $empty, $cat_selector ) {
 	return '#homeContent ' . $cat_selector . ' a, ';
+}, 10, 2 );
+```
+
+### teccc_fix_category_background_color
+
+Use this filter is your theme seems to be overriding your background color. You will have to do some investigating on your own to find the CSS selector that is causing the override. Once you have that you can use this filter and version 4.6.0 of the plugin to fix it.
+
+As an example, your theme inserts some CSS that seems to override the CSS selectors in Category Colors. Find that selector and add it to your filter to add that selector in the Category Colors background CSS.
+
+`$empty` is what the filter returns. The default value is `null`. `$cat_selector` is the `.tribe-events-category-{$slug}` value for use in your return value.
+
+```php
+add_filter( 'teccc_fix_category_background_color', function( $empty, $cat_selector ) {
+	return '.events-archive.events-gridview #tribe-events-content table .type-tribe_events, ';
 }, 10, 2 );
 ```
 
