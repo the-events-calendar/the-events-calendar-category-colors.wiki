@@ -58,7 +58,7 @@ As an example, your theme inserts some CSS that seems to override the CSS select
 
 ```php
 add_filter( 'teccc_fix_category_background_color', function( $empty, $cat_selector ) {
-	return '.events-archive.events-gridview #tribe-events-content table .type-tribe_events, ';
+    return '.events-archive.events-gridview #tribe-events-content table .type-tribe_events.tribe-events-category-' . $cat_selector . ', ';
 }, 10, 2 );
 ```
 
