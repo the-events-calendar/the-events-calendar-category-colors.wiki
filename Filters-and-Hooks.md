@@ -62,6 +62,44 @@ add_filter( 'teccc_fix_category_background_color', function( $empty, $cat_select
 }, 10, 2 );
 ```
 
+### teccc_add_terms
+
+WPML integration is now here. Add all your translated category terms in the following manner. Once added, the event categories will be available in the Category Colors Settings.
+
+```php
+add_filter( 'teccc_add_terms', function(){
+	$translated_terms = array(
+		'atelier-cuisine-en-anglais',
+		'atelier-cuisine-en-espagnol',
+		'atelier-cuisine-en-francais',
+		'cooking-classes-in-english',
+		'cooking-classes-in-french',
+		'cooking-classes-in-spanish',
+	);
+
+	return $translated_terms;
+});
+```
+
+### teccc_delete_terms
+
+You can either delete these added terms from the _Events Categories_ page or using the following manner.
+
+```php
+add_filter( 'teccc_delete_terms', function(){
+	$translated_terms = array(
+		'atelier-cuisine-en-anglais',
+		'atelier-cuisine-en-espagnol',
+		'atelier-cuisine-en-francais',
+		'cooking-classes-in-english',
+		'cooking-classes-in-french',
+		'cooking-classes-in-spanish',
+	);
+
+	//return $translated_terms;
+});
+```
+
 ## Hooks
 
 ### teccc_add_legend_css
