@@ -18,3 +18,5 @@ As an example,
     }
 
 This will prevent any unnecessary errors if the plugin is ever deactivated.
+
+As an example plugin to hold all these settings take a look at [Category Colors Options](https://github.com/afragen/category-colors-options). Fork it to create your own.
