@@ -10,7 +10,6 @@ Some quick links to help you:
 * [[Customizing Category Colors Plugin]]
   * [[Filters and Hooks]]
   * Settings Functions
-      * [[Changing the Legend Position]]
       * [[Adding Legend to Additional Views]]
       * [[Ignoring One or More Categories]]
       * [[Adding Additional Text Colors]]
