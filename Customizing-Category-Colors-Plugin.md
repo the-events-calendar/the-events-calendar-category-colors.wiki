@@ -11,10 +11,8 @@ You should enclose all _settings functions_ in the following code block to preve
 As an example,
 
     if ( class_exists( '\\Fragen\\Category_Colors\\Main' ) ) {
-
-	    teccc_reposition_legend( 'tribe_events_before_footer' );
 	    teccc_add_text_color( 'Red', '#f00' );
-	    teccc_add_legend_view( 'upcoming' );
+	    teccc_add_legend_view( 'list' );
     }
 
 This will prevent any unnecessary errors if the plugin is ever deactivated.
